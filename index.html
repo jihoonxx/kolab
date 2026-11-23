@@ -550,6 +550,7 @@ a.kp:hover .kt{color:var(--accent)}
 
   <h2>Funded projects <span style="color:var(--muted);font-weight:400;font-size:.7em">ongoing</span></h2>
   <ul class="funds">
+    <li><span>Multimodal analysis platform for biological transport and metabolism based on μNMR-integrated vascularized microfluidic chips<br><small style="color:var(--muted)">혈관화 미세유체칩 μNMR 통합 기반 생체 수송 대사 다중모드 분석 플랫폼 개발</small><br><small style="color:var(--muted)">Basic Research Program – Global Matching (Germany) · MSIT / NRF · International collaboration with Prof. Marcel Utz, Karlsruhe Institute of Technology (KIT)</small><span class="pi-tag">PI</span></span><span class="yrs">2026–2029</span></li>
     <li><span>Multi-organoid digital twin platform for predicting therapeutic responses in autoimmune diseases<br><small style="color:var(--muted)">Excellent Young Researcher Program · MSIT / NRF</small><span class="pi-tag">PI</span></span><span class="yrs">2026–2031</span></li>
     <li><span>Immune cell discovery platform for cancer therapy<br><small style="color:var(--muted)">Engineering Research Center (ERC) · MSIT / NRF · Co-Investigator</small></span><span class="yrs">2023–2030</span></li>
     <li><span>Microphysiological systems for immunotherapy safety evaluation<br><small style="color:var(--muted)">Korea ARPA-H Project · MOHW / KHIDI</small></span><span class="yrs">2024–2029</span></li>
@@ -871,6 +872,7 @@ const AXES = [
 ];
 // [axis, image, modality, title, text, collaborator, credit, [key paper titles]]
 const topics = [
+ ['ax-vascular','perfusable-vessel','fluor','Vessel-on-a-Chip × μNMR','Together with the group of Prof. Marcel Utz at the Karlsruhe Institute of Technology (KIT), Germany, we are integrating perfusable blood vessel-on-a-chip models with microfluidic NMR (microNMR). Combining engineered human microvessels with non-invasive, label-free NMR readouts lets us follow metabolic and functional changes in living vascular tissue over time, opening a new route to study vascular disease and evaluate therapies.','Karlsruhe Institute of Technology (KIT), Germany','',[]],
  ['ax-vascular','corneal','fluor','Angiogenesis-on-a-Chip','A 3D angiogenesis model within a microfluidic chip enables real-time live imaging of vascular sprouting, remodeling, and barrier function. Patient-derived endothelial cells capture patient-specific vascular morphogenesis for personalized drug screening in a high-throughput format.','','Jaehong Min & Sujin Kim',['Human Ocular Angiogenesis-Inspired Vascular Models on an Injection-Molded Microfluidic Chip','Synergistic Inhibition of VEGF-induced Angiogenesis and Vascular Leakage by Bicistronic Co-expression of Aflibercept and COMP-Ang1']],
  ['ax-vascular','vascularized-skin','r3d','Vascularized Skin-on-a-Chip','This model integrates epidermis, dermis, and perfusable microvascular networks. Designed for high-throughput use, it enables reliable testing of skin irritation and sensitization as an alternative to animal-based assays.','Kolmar Korea','',['Innovations in Skin Microphysiological Systems for Nonclinical Testing and FDA Modernization','Microfluidics-Based Skin Irritation Test Using In Vitro 3D Angiogenesis Platform']],
  ['ax-vascular','brain-organoid','fluor','Brain Organoid-on-a-Chip','Our platform supports complex neural networks and axonal myelination for studies of pain signaling, analgesic screening, and neurological disorders, and for evaluating cell-based therapies for neurodegenerative and neuropathic conditions.','KIST','Heesuh Yi',['Modeling Neural Circuit, Blood–Brain Barrier, and Myelination on a Microfluidic 96-Well Plate','A Microfluidic Cell Culture Platform for Modeling Aligned Peripheral Nerve Bundle, Connection, and Myelination']],
@@ -939,6 +941,7 @@ function countUp(){
 }
 /* ---------- news ---------- */
 const NEWS = [
+ ['2026.11','고지훈 교수 연구팀의 <em>“혈관화 미세유체칩 μNMR 통합 기반 생체 수송 대사 다중모드 분석 플랫폼 개발”</em> 과제가 2026년도 <em>개인기초연구사업 글로벌 매칭형(독일)</em>에 선정되었습니다. 독일 KIT(Karlsruhe Institute of Technology) Marcel Utz 교수 연구팀과 함께 공동 연구를 수행합니다.'],
  ['2026.10.22','희수, 영서, 태임, 수빈, 세빈이 참여한 리뷰 논문 <em>“Engineering Mechanobiology in Microphysiological Systems: From Mechanical Microenvironments to Quantitative Readouts”</em>가 Journal of Mechanical Science and Technology (JMST)에 Accept 되었습니다. 축하합니다!'],
  ['2026.10','고지훈 교수가 Stanford University–Elsevier <em>World’s Top 2% Scientists</em> 2026 (single-year) 명단에 선정되었습니다. (<a href="https://doi.org/10.17632/btchxktzyw" target="_blank" rel="noopener">Elsevier Data Repository</a>)'],
  ['2026.09.05','우주, 영서, 은서, 민서, 상윤의 논문 <em>“From elastomer to thermoplastic: A material translation framework for scalable vascularized organ-on-a-chip drug screening”</em>이 Materials Today Advances에 게재되었습니다.'],
