@@ -742,10 +742,6 @@ const ugs = [
  ['minseo','변민서','Minseo Byeon','2025.07–','BioNano Technology, Gachon Univ.',''],
  ['eunseo','박은서','Eun Seo Park','2025.07–','BioNano Technology, Gachon Univ.',''],
  ['subeen','양수빈','Subeen Yang','2026.04–','Chemical & Biological Eng., Gachon Univ.',''],
- ['yeongseo','진영서','Yeongseo Jin','2025.07–','BioNano Technology, Gachon Univ.',''],
- ['sebin','김세빈','Sebin Kim','2026.04–','Chemical & Biological Eng., Gachon Univ.',''],
- ['minwoo','정민우','Minwoo Chung','2026.04–','BioNano Technology, Gachon Univ.',''],
- ['soeun','김소은','Soeun Kim','2026.04–','BioNano Technology, Gachon Univ.',''],
 ];
 document.getElementById('ugrads').innerHTML = ugs.map(u=>`
  <div class="ug">${avatar(u[0],u[2])}<span class="n">${u[1]} <span style="font-weight:400;color:var(--muted)">${u[2]}</span></span>
@@ -755,10 +751,6 @@ const alumni = [
  ['yedam','이예담','Yedam Lee','Researcher, KOLAB (2023.06–2025.09) · Now M.S. student, TU München'],
  ['taeim','이태임','Taeim Lee','M.S., Gachon University (2026.02)'],
  ['jaehong','민재홍','Jaehong Min','M.S., Gachon University (2026.02) · Now Ph.D. student, Kyushu University'],
- ['','한건우','Geonwoo Han','Now M.S. student, GIST'],
- ['','최수인','Suin Choi','Undergraduate, Gachon Univ.'],
- ['','엄세림','Serim Eom','Undergraduate, Gachon Univ.'],
- ['','맹윤정','Yunjeong Maeng','Undergraduate, Gachon Univ.'],
 ];
 document.getElementById('alumni').innerHTML = alumni.map(a=>`<li>${avatar(a[0],a[2],'')}<div><b>${a[1]}</b> ${a[2]}<small>${a[3]}</small></div></li>`).join('');
 
