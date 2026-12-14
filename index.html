@@ -117,12 +117,13 @@ code,.kw{font:500 .86em/1 var(--mono);background:var(--accent-soft);color:var(--
 .mail{font:400 13px/1.4 var(--mono);color:var(--muted);user-select:all}
 .person p{font-size:14.5px;margin:10px 0 0}
 @media (max-width:560px){.person{grid-template-columns:1fr;gap:12px}.ph{width:96px;height:96px}}
-.ugrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:26px 22px;margin-top:8px}
-.ug{display:flex;flex-direction:column;gap:2px;min-width:0}
-.ug .ph{width:96px;height:96px;margin-bottom:8px}
-.ug .ph.ini{font-size:24px}
-.ug .n{font-weight:600}
-.ug .s{font-size:13px;color:var(--muted);line-height:1.5}
+.ugrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:36px 28px;margin-top:12px}
+.ug{display:flex;flex-direction:column;gap:3px;min-width:0}
+.ug .ph{width:150px;height:150px;margin-bottom:12px}
+@media (max-width:560px){.ugrid{grid-template-columns:repeat(2,1fr);gap:28px 16px}.ug .ph{width:110px;height:110px}}
+.ug .ph.ini{font-size:34px}
+.ug .n{font-weight:600;font-size:16.5px}
+.ug .s{font-size:14px;color:var(--muted);line-height:1.55}
 .alumni{list-style:none;padding:0;margin:0}
 .alumni li{display:flex;gap:16px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
 .alumni img,.alumni .ini{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
