@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "Visit to the National NanoFab Center (NNFC)",
+    "place": "나노종합기술원, Daejeon, Korea",
+    "caption": "박유민 박사님의 초청으로 대전 나노종합기술원을 방문했습니다. 고지훈 교수와 이희수, 박우주, 양수빈 학생이 300 mm 반도체 공정 팹과 나노바이오 센서 전시를 둘러보고, 바이오센서 연구에 관해 의견을 나누었습니다.",
+    "photos": [
+      "images/moments/2026-12-nnfc-1.jpg",
+      "images/moments/2026-12-nnfc-2.jpg",
+      "images/moments/2026-12-nnfc-3.jpg",
+      "images/moments/2026-12-nnfc-4.jpg",
+      "images/moments/2026-12-nnfc-5.jpg",
+      "images/moments/2026-12-nnfc-6.jpg",
+      "images/moments/2026-12-nnfc-7.jpg",
+      "images/moments/2026-12-nnfc-8.jpg",
+      "images/moments/2026-12-nnfc-9.jpg",
+      "images/moments/2026-12-nnfc-10.jpg"
+    ]
+  },
+  {
     "date": "2026-12-07",
     "end": "2026-12-11",
     "title": "MMB 2026 · Microtechnologies in Medicine and Biology",
@@ -102,6 +120,17 @@
     ]
   },
   {
+    "date": "2026-08-13",
+    "title": "2026 MPS-NEXT Mini Symposium",
+    "place": "Dongguk University, Seoul",
+    "caption": "MPS 분야를 이끌어 갈 차세대 연구자들의 교류의 장. 가천대–성균관대–동국대 연구실이 모여 최신 연구를 공유했고, KOLAB에서는 상윤, 우주, 은서가 발표했습니다.",
+    "photos": [
+      "images/moments/2026-08-mpsnext-1.jpg",
+      "images/moments/2026-08-mpsnext-2.jpg",
+      "images/moments/2026-08-mpsnext-3.jpg"
+    ]
+  },
+  {
     "date": "2026-06-18",
     "end": "2026-06-20",
     "title": "ERC Symposium & Summer MT in Samcheok",
@@ -143,17 +172,6 @@
       "images/moments/2026-04-kyushu-4.jpg",
       "images/moments/2026-04-kyushu-5.jpg",
       "images/moments/2026-04-kyushu-6.jpg"
-    ]
-  },
-  {
-    "date": "2026-08-13",
-    "title": "2026 MPS-NEXT Mini Symposium",
-    "place": "Dongguk University, Seoul",
-    "caption": "MPS 분야를 이끌어 갈 차세대 연구자들의 교류의 장. 가천대–성균관대–동국대 연구실이 모여 최신 연구를 공유했고, KOLAB에서는 상윤, 우주, 은서가 발표했습니다.",
-    "photos": [
-      "images/moments/2026-08-mpsnext-1.jpg",
-      "images/moments/2026-08-mpsnext-2.jpg",
-      "images/moments/2026-08-mpsnext-3.jpg"
     ]
   }
 ]
