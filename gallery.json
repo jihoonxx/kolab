@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "KOLAB Year-End Gathering 2026",
+    "place": "Seoul, Korea",
+    "caption": "연구실 멤버 모두가 함께 모여 2026년의 마지막을 보냈습니다. 한 해 동안 함께 달려온 서로를 격려하며, 다 함께 2027년을 빛낼 준비를 마쳤습니다.",
+    "photos": [
+      "images/moments/2026-12-yearend-1.jpg",
+      "images/moments/2026-12-yearend-2.jpg",
+      "images/moments/2026-12-yearend-3.jpg"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "end": "2026-12-19",
     "title": "KSCBFM Winter Workshop 2026 · Neurovascular Frontiers",
